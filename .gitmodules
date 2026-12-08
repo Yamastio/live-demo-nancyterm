@@ -1,0 +1,3 @@
+[submodule "themes/nancyterm"]
+	path = themes/nancyterm
+	url = https://github.com/Yamastio/hugo-theme-nancyterm.git

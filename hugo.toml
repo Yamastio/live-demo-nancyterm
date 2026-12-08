@@ -1,0 +1,40 @@
+baseURL = 'https://term.nancynesia.com/'
+locale = 'en-us'
+title = 'NancyTerm'
+theme = "nancyterm"
+enableRobotsTXT = true
+
+[params]
+  description = "Explore NancyTerm, an interactive terminal-style Hugo theme by Yamastio."
+  subtitle = "Interactive Hugo theme by Yamastio · Explore, build, make it yours."
+  terminalTitle = "nancyterm — live demo"
+  prompt = "visitor@nancyterm:~$"
+  showStats = true
+  asciiArt = ""
+
+[markup.highlight]
+  noClasses = false
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+[[menu.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 20
+[[menu.main]]
+  name = "Install theme"
+  url = "/install/"
+  weight = 30
+[[menu.main]]
+  name = "GitHub ↗"
+  url = "https://github.com/Yamastio/hugo-theme-nancyterm"
+  weight = 40
+[[menu.main]]
+  name = "nancynesia.com ↗"
+  url = "https://nancynesia.com/"
+  weight = 50
